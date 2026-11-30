@@ -1,4 +1,4 @@
-# Informe de inteligencia â€” 2026-11-29 13:49 UTC
+# Informe de inteligencia â€” 2026-11-30 16:14 UTC
 
 > Este informe **no opera**: mide y publica. No contiene objetivos, stops ni planes de entrada.
 
@@ -23,7 +23,7 @@
 | Exchange | Precio | Edad (s) | Estado |
 |---|---:|---:|---|
 | Binance | None | None | caído (HTTPError: HTTP Error 451: ) |
-| OKX | 59464.9 | 0.9 | OK |
+| OKX | 59144.5 | -0.7 | OK |
 | Bybit | None | None | caído (HTTPError: HTTP Error 403: F) |
 
 **Veredicto: `no_concluyente`** — solo 1 exchange(s) respondieron (Binance, Bybit fallo)
@@ -70,12 +70,12 @@ Historia medida: **402629 velas**, 2023-01-01 â†’ 2026-10-30. Un *toque* es
 
 | Archivo | Filas |
 |---|---:|
-| funding | 5137 |
-| global_cuentas | 17108 |
-| oi | 17108 |
-| taker | 11078 |
-| top_cuentas | 17108 |
-| top_posiciones | 17108 |
+| funding | 5141 |
+| global_cuentas | 17425 |
+| oi | 17425 |
+| taker | 11152 |
+| top_cuentas | 17425 |
+| top_posiciones | 17425 |
 
 - Muestra efectiva: **84**
 - Skill OOS: 0.026 Â· ECE 0.0144 Â· PSI 0.2165
