@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-24T00:44:29.010956+00:00",
+  "generado": "2026-12-01T03:46:28.530570+00:00",
   "dias": 7,
   "series": [
     {
@@ -61,7 +61,7 @@
   ],
   "evolucion": {
     "funding": {
-      "n": 4,
+      "n": 5,
       "puntos": [
         {
           "fecha": "2026-11-02",
@@ -78,13 +78,17 @@
         {
           "fecha": "2026-11-24",
           "percentil": 1.0
+        },
+        {
+          "fecha": "2026-12-01",
+          "percentil": 1.0
         }
       ],
       "delta_pp": 0.0,
       "tendencia": "estable"
     },
     "global_cuentas": {
-      "n": 4,
+      "n": 5,
       "puntos": [
         {
           "fecha": "2026-11-02",
@@ -101,13 +105,17 @@
         {
           "fecha": "2026-11-24",
           "percentil": 0.9404
+        },
+        {
+          "fecha": "2026-12-01",
+          "percentil": 0.9404
         }
       ],
       "delta_pp": 9.3,
       "tendencia": "estable"
     },
     "oi": {
-      "n": 4,
+      "n": 5,
       "puntos": [
         {
           "fecha": "2026-11-02",
@@ -124,13 +132,17 @@
         {
           "fecha": "2026-11-24",
           "percentil": 0.8035
+        },
+        {
+          "fecha": "2026-12-01",
+          "percentil": 0.8035
         }
       ],
       "delta_pp": 22.8,
       "tendencia": "estable"
     },
     "oi_valor": {
-      "n": 4,
+      "n": 5,
       "puntos": [
         {
           "fecha": "2026-11-02",
@@ -147,13 +159,17 @@
         {
           "fecha": "2026-11-24",
           "percentil": 0.119
+        },
+        {
+          "fecha": "2026-12-01",
+          "percentil": 0.119
         }
       ],
       "delta_pp": 6.2,
       "tendencia": "estable"
     },
     "taker": {
-      "n": 4,
+      "n": 5,
       "puntos": [
         {
           "fecha": "2026-11-02",
@@ -170,13 +186,17 @@
         {
           "fecha": "2026-11-24",
           "percentil": 1.0
+        },
+        {
+          "fecha": "2026-12-01",
+          "percentil": 1.0
         }
       ],
       "delta_pp": 31.5,
       "tendencia": "estable"
     },
     "top_cuentas": {
-      "n": 4,
+      "n": 5,
       "puntos": [
         {
           "fecha": "2026-11-02",
@@ -193,13 +213,17 @@
         {
           "fecha": "2026-11-24",
           "percentil": 0.9399
+        },
+        {
+          "fecha": "2026-12-01",
+          "percentil": 0.9399
         }
       ],
       "delta_pp": 9.1,
       "tendencia": "estable"
     },
     "top_posiciones": {
-      "n": 4,
+      "n": 5,
       "puntos": [
         {
           "fecha": "2026-11-02",
@@ -215,6 +239,10 @@
         },
         {
           "fecha": "2026-11-24",
+          "percentil": 0.5026
+        },
+        {
+          "fecha": "2026-12-01",
           "percentil": 0.5026
         }
       ],
