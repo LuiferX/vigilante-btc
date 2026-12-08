@@ -5159,3 +5159,6 @@
 {"source": "okx_funding", "symbol": "BTCUSDT", "fundingRate": "-0.0000546715101211", "fundingTime": 1796572800000, "markPrice": null, "collected_at": "2026-12-07T15:49:07.159961+00:00"}
 {"source": "okx_funding", "symbol": "BTCUSDT", "fundingRate": "0.0000157136352002", "fundingTime": 1796601600000, "markPrice": null, "collected_at": "2026-12-07T15:49:07.159956+00:00"}
 {"source": "okx_funding", "symbol": "BTCUSDT", "fundingRate": "-0.0001071829808715", "fundingTime": 1796630400000, "markPrice": null, "collected_at": "2026-12-07T15:49:07.159936+00:00"}
+{"source": "okx_funding", "symbol": "BTCUSDT", "fundingRate": "0.0000003315042228", "fundingTime": 1796659200000, "markPrice": null, "collected_at": "2026-12-08T15:42:52.738909+00:00"}
+{"source": "okx_funding", "symbol": "BTCUSDT", "fundingRate": "0.0000127490910108", "fundingTime": 1796688000000, "markPrice": null, "collected_at": "2026-12-08T15:42:52.738906+00:00"}
+{"source": "okx_funding", "symbol": "BTCUSDT", "fundingRate": "-0.0000135759321178", "fundingTime": 1796716800000, "markPrice": null, "collected_at": "2026-12-08T15:42:52.738885+00:00"}
