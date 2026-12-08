@@ -1,4 +1,4 @@
-# Digest semanal de posicionamiento — 2026-12-01 03:46 UTC
+# Digest semanal de posicionamiento — 2026-12-08 02:54 UTC
 
 > Cambio del percentil causal (ventana 30 d) en 7 días. Esto no opera: informa.
 
@@ -22,13 +22,13 @@
 
 | Serie | Cortes | Tendencia | Δ (pp) | Últimos valores |
 |---|---:|---|---:|---|
-| funding | 5 | estable | 0.0 | 100, 100, 100, 100, 100 |
-| global_cuentas | 5 | estable | 9.3 | 85, 94, 94, 94, 94 |
-| oi | 5 | estable | 22.8 | 58, 80, 80, 80, 80 |
-| oi_valor | 5 | estable | 6.2 | 6, 12, 12, 12, 12 |
-| taker | 5 | estable | 31.5 | 68, 100, 100, 100, 100 |
-| top_cuentas | 5 | estable | 9.1 | 85, 94, 94, 94, 94 |
-| top_posiciones | 5 | estable | -4.6 | 55, 50, 50, 50, 50 |
+| funding | 6 | estable | 0.0 | 100, 100, 100, 100, 100, 100 |
+| global_cuentas | 6 | estable | 9.3 | 85, 94, 94, 94, 94, 94 |
+| oi | 6 | estable | 22.8 | 58, 80, 80, 80, 80, 80 |
+| oi_valor | 6 | estable | 6.2 | 6, 12, 12, 12, 12, 12 |
+| taker | 6 | estable | 31.5 | 68, 100, 100, 100, 100, 100 |
+| top_cuentas | 6 | estable | 9.1 | 85, 94, 94, 94, 94, 94 |
+| top_posiciones | 6 | estable | -4.6 | 55, 50, 50, 50, 50, 50 |
 
 > Cada percentil se mide dentro de **su** ventana rodante de 30 días: comparan posiciones relativas, no valores absolutos. Con el archivo empezado el 2026-11-01, los primeros cortes tienen menos historia detrás y son más ruidosos.
 
