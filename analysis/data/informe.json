@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T15:59:08.779058+00:00",
+  "generado": "2026-12-09T18:29:22.765496+00:00",
   "bloques": {
     "posicionamiento": [
       {
@@ -69,22 +69,22 @@
     "sistema": {
       "archivo": {
         "funding": {
-          "filas": 5164
+          "filas": 5168
         },
         "global_cuentas": {
-          "filas": 19726
+          "filas": 20044
         },
         "oi": {
-          "filas": 19726
+          "filas": 20044
         },
         "taker": {
-          "filas": 11654
+          "filas": 11728
         },
         "top_cuentas": {
-          "filas": 19726
+          "filas": 20044
         },
         "top_posiciones": {
-          "filas": 19726
+          "filas": 20044
         }
       },
       "validation": {
@@ -265,7 +265,7 @@
       }
     },
     "integridad": {
-      "generado": "2026-12-08T15:59:08.715215+00:00",
+      "generado": "2026-12-09T18:29:22.701389+00:00",
       "precios": {
         "Binance": {
           "precio": null,
@@ -274,9 +274,9 @@
           "err": "HTTPError: HTTP Error 451: "
         },
         "OKX": {
-          "precio": 46417.7,
-          "ts": 1796745547869,
-          "edad_seg": 0.5
+          "precio": 50794.0,
+          "ts": 1796840961354,
+          "edad_seg": 0.9
         },
         "Bybit": {
           "precio": null,
