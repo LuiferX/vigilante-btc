@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T11:49:40.845815+00:00",
+  "generado": "2026-12-26T11:18:12.469691+00:00",
   "precios": {
     "Binance": {
       "precio": null,
@@ -8,9 +8,9 @@
       "err": "HTTPError: HTTP Error 451: "
     },
     "OKX": {
-      "precio": 50276.5,
-      "ts": 1798199380365,
-      "edad_seg": 0.1
+      "precio": 49317.2,
+      "ts": 1798283891665,
+      "edad_seg": 0.6
     },
     "Bybit": {
       "precio": null,
