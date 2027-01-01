@@ -1,29 +1,26 @@
 {
-  "generado": "2026-12-31T12:44:48.002405+00:00",
+  "generado": "2027-01-01T13:14:36.331517+00:00",
   "precios": {
     "Binance": {
-      "precio": 51032.4,
-      "ts": 1798721082264,
-      "edad_seg": 4.8
+      "precio": null,
+      "ts": null,
+      "edad_seg": null,
+      "err": "HTTPError: HTTP Error 451: "
     },
     "OKX": {
-      "precio": 51049.9,
-      "ts": 1798721087365,
-      "edad_seg": -0.3
+      "precio": 49529.0,
+      "ts": 1798809275368,
+      "edad_seg": 0.6
     },
     "Bybit": {
-      "precio": 51029.5,
-      "ts": 1798721088002,
-      "edad_seg": -0.9
+      "precio": null,
+      "ts": null,
+      "edad_seg": null,
+      "err": "HTTPError: HTTP Error 403: Forbidden"
     }
   },
   "veredicto": {
-    "nivel": "ok",
-    "detalle": "3 exchanges coinciden dentro de 0.5%",
-    "mediana": 51032.4,
-    "anomalias": [],
-    "stale": [],
-    "caidos": [],
-    "dispersion_pct": 0.04
+    "nivel": "no_concluyente",
+    "detalle": "solo 1 exchange(s) respondieron (Binance, Bybit fallo)"
   }
 }

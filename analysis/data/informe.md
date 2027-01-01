@@ -1,4 +1,4 @@
-# Informe de inteligencia â€” 2026-12-31 12:44 UTC
+# Informe de inteligencia â€” 2027-01-01 13:14 UTC
 
 > Este informe **no opera**: mide y publica. No contiene objetivos, stops ni planes de entrada.
 
@@ -6,22 +6,27 @@
 
 | Serie | Valor | Percentil | Lectura | Obs | Ventana |
 |---|---:|---:|---|---:|---:|
-| funding | 0.0001 | 100.0 % | alto | 1107 | 400 d |
-| taker | 1.8458 | 93.5 % | normal | 712 | 30 d |
+| funding | 0.0001 | 100.0 % | alto | 1201 | 400 d |
+| global_cuentas | 2.5398 | 94.0 % | normal | 8641 | 30 d |
+| oi | 96791.1 | 80.3 % | normal | 8641 | 30 d |
+| oi_valor | 7.5258e+09 | 11.9 % | normal | 8641 | 30 d |
+| taker | 8.9457 | 100.0 % | alto | 8625 | 30 d |
+| top_cuentas | 2.6887 | 94.0 % | normal | 8641 | 30 d |
+| top_posiciones | 1.6986 | 50.3 % | normal | 8641 | 30 d |
 
 > **Caveat honesto:** cuando el Ãºltimo pago de funding es exactamente la tasa por defecto (+0,0001, que agrupa ~27 % de los pagos), el percentil marca 100 % **sin que sea un extremo real**. Es un empate masivo, no una seÃ±al. El motor ya descuenta esto en la investigaciÃ³n (H1); aquÃ­ se declara para que no se lea como 'funding en mÃ¡ximos'.
+
+**Lectura cruzada:** el OI en contratos estÃ¡ en el percentil 80, pero el OI **en dÃ³lares** en el 12. Si el primero es alto y el segundo bajo, hay el mismo interÃ©s abierto sobre un precio menor: apalancamiento mÃ¡s frÃ¡gil, no mÃ¡s grande.
 
 ## 2. Integridad de datos (3 exchanges)
 
 | Exchange | Precio | Edad (s) | Estado |
 |---|---:|---:|---|
-| Binance | 51032.4 | 4.8 | OK |
-| OKX | 51049.9 | -0.3 | OK |
-| Bybit | 51029.5 | -0.9 | OK |
+| Binance | None | None | caído (HTTPError: HTTP Error 451: ) |
+| OKX | 49529.0 | 0.6 | OK |
+| Bybit | None | None | caído (HTTPError: HTTP Error 403: F) |
 
-**Veredicto: `ok`** — 3 exchanges coinciden dentro de 0.5%
-
-Dispersión entre exchanges: **0.04 %** (umbral de anomalía: 0,5 %; flash crash: 2 % en 5 min).
+**Veredicto: `no_concluyente`** — solo 1 exchange(s) respondieron (Binance, Bybit fallo)
 
 > Si dos exchanges discrepan más del 0,5 % o hay un flash crash, el resto de las cifras de este informe deben leerse con reserva: los datos que las alimentan no serían fiables.
 
@@ -65,12 +70,12 @@ Historia medida: **402629 velas**, 2023-01-01 â†’ 2026-10-30. Un *toque* es
 
 | Archivo | Filas |
 |---|---:|
-| funding | 5317 |
-| global_cuentas | 26311 |
-| oi | 26311 |
-| taker | 14019 |
-| top_cuentas | 26311 |
-| top_posiciones | 26311 |
+| funding | 5236 |
+| global_cuentas | 26605 |
+| oi | 26605 |
+| taker | 13382 |
+| top_cuentas | 26605 |
+| top_posiciones | 26605 |
 
 - Muestra efectiva: **84**
 - Skill OOS: 0.026 Â· ECE 0.0144 Â· PSI 0.2165

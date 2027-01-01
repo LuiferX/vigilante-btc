@@ -1,42 +1,132 @@
 {
-  "generado": "2026-12-31T12:44:46.957073+00:00",
+  "generado": "2027-01-01T13:14:35.773901+00:00",
   "nota": "percentiles causales: sin look-ahead",
   "series": {
     "funding": {
       "serie": "funding",
       "ventana_dias": 400,
       "corte": {
-        "t": "2026-12-30T08:00:00.002000+00:00",
+        "t": "2026-11-01T00:00:00+00:00",
         "valor": 0.0001,
         "percentil": 1.0,
-        "n_ventana": 1107,
+        "n_ventana": 1201,
         "min": -0.00015178,
         "max": 0.0001,
-        "mediana": 3.645e-05,
-        "desde": "2025-11-25T08:00:00.009000+00:00",
-        "hasta": "2026-12-30T08:00:00.002000+00:00"
+        "mediana": 3.593e-05,
+        "desde": "2025-09-27T00:00:00+00:00",
+        "hasta": "2026-11-01T00:00:00+00:00"
       },
       "lectura": "alto",
-      "n_total": 5084,
-      "cobertura_dias": 1725.7
+      "n_total": 5000,
+      "cobertura_dias": 1666.3
+    },
+    "global_cuentas": {
+      "serie": "global_cuentas",
+      "ventana_dias": 30,
+      "corte": {
+        "t": "2026-11-01T04:20:00+00:00",
+        "valor": 2.5398,
+        "percentil": 0.9404,
+        "n_ventana": 8641,
+        "min": 0.8512,
+        "max": 2.8417,
+        "mediana": 1.6745,
+        "desde": "2026-10-02T04:20:00+00:00",
+        "hasta": "2026-11-01T04:20:00+00:00"
+      },
+      "lectura": "normal",
+      "n_total": 8931,
+      "cobertura_dias": 31.0
+    },
+    "oi": {
+      "serie": "oi",
+      "ventana_dias": 30,
+      "corte": {
+        "t": "2026-11-01T04:20:00+00:00",
+        "valor": 96791.057,
+        "percentil": 0.8035,
+        "n_ventana": 8641,
+        "min": 90822.067,
+        "max": 100344.264,
+        "mediana": 94757.524,
+        "desde": "2026-10-02T04:20:00+00:00",
+        "hasta": "2026-11-01T04:20:00+00:00"
+      },
+      "lectura": "normal",
+      "n_total": 8931,
+      "cobertura_dias": 31.0
+    },
+    "oi_valor": {
+      "serie": "oi_valor",
+      "ventana_dias": 30,
+      "corte": {
+        "t": "2026-11-01T04:20:00+00:00",
+        "valor": 7525804734.0267,
+        "percentil": 0.119,
+        "n_ventana": 8641,
+        "min": 7260237395.7696,
+        "max": 8709521674.290333,
+        "mediana": 7747540431.3022,
+        "desde": "2026-10-02T04:20:00+00:00",
+        "hasta": "2026-11-01T04:20:00+00:00"
+      },
+      "lectura": "normal",
+      "n_total": 8931,
+      "cobertura_dias": 31.0
     },
     "taker": {
       "serie": "taker",
       "ventana_dias": 30,
       "corte": {
-        "t": "2026-12-31T12:35:00+00:00",
-        "valor": 1.8458,
-        "percentil": 0.9354,
-        "n_ventana": 712,
-        "min": 0.2506,
-        "max": 5.2277,
-        "mediana": 1.0064,
-        "desde": "2026-12-28T01:15:00+00:00",
-        "hasta": "2026-12-31T12:35:00+00:00"
+        "t": "2026-11-01T04:15:00+00:00",
+        "valor": 8.9457,
+        "percentil": 1.0,
+        "n_ventana": 8625,
+        "min": 0.058,
+        "max": 8.9457,
+        "mediana": 0.9799,
+        "desde": "2026-10-02T04:15:00+00:00",
+        "hasta": "2026-11-01T04:15:00+00:00"
+      },
+      "lectura": "alto",
+      "n_total": 8915,
+      "cobertura_dias": 31.0
+    },
+    "top_cuentas": {
+      "serie": "top_cuentas",
+      "ventana_dias": 30,
+      "corte": {
+        "t": "2026-11-01T04:20:00+00:00",
+        "valor": 2.6887,
+        "percentil": 0.9399,
+        "n_ventana": 8641,
+        "min": 0.908,
+        "max": 3.029,
+        "mediana": 1.7617,
+        "desde": "2026-10-02T04:20:00+00:00",
+        "hasta": "2026-11-01T04:20:00+00:00"
       },
       "lectura": "normal",
-      "n_total": 9627,
-      "cobertura_dias": 91.4
+      "n_total": 8931,
+      "cobertura_dias": 31.0
+    },
+    "top_posiciones": {
+      "serie": "top_posiciones",
+      "ventana_dias": 30,
+      "corte": {
+        "t": "2026-11-01T04:20:00+00:00",
+        "valor": 1.6986,
+        "percentil": 0.5026,
+        "n_ventana": 8641,
+        "min": 1.2544,
+        "max": 2.2377,
+        "mediana": 1.6975,
+        "desde": "2026-10-02T04:20:00+00:00",
+        "hasta": "2026-11-01T04:20:00+00:00"
+      },
+      "lectura": "normal",
+      "n_total": 8931,
+      "cobertura_dias": 31.0
     }
   }
 }
